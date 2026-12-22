@@ -1,0 +1,20 @@
+# Admin License Generator (NEVER PUSH TO GITHUB)
+license_generator.py
+*generator*.py
+create_readme.py
+
+# Local AES-256 Encrypted Vaults & Test Data
+*.dat
+*.json
+*.xlsx
+*.xls
+*.csv
+*_AUDIT_REPORT.txt
+*_SPLIT/
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
